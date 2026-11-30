@@ -1,0 +1,13 @@
+{
+  "id": "1c6bed26-dc89-40dc-abbc-deb357088757",
+  "name": "Sparkle Motion RGB Blink",
+  "description": "Blink the onboard NeoPixel status LED on GPIO2 at low brightness.",
+  "boards": [
+    "adafruit/sparkle-motion"
+  ],
+  "upstream": "https://github.com/espressif/esp-idf/blob/f5c3654a1c2d2a01f7f67def7a0dc48e691f63c0/examples/get-started/blink/main/blink_example_main.c",
+  "tags": [
+    "example"
+  ],
+  "author_id": "espressif"
+}
