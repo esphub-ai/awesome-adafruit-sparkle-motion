@@ -1,7 +1,7 @@
 {
   "id": "d17d449b-7a01-4fbc-a438-6c72323660dd",
   "name": "Sparkle Motion Mini & Stick RGB Blink",
-  "description": "Blink the onboard NeoPixel status LED on GPIO18 at low brightness.",
+  "description": "EspHub adaptation for Adafruit Sparkle Motion Mini and Adafruit Sparkle Motion Stick based on espressif/esp-idf blink example (commit f5c3654a). Blink the onboard NeoPixel status LED on GPIO18 at low brightness.",
   "boards": [
     "adafruit/sparkle-motion-mini",
     "adafruit/sparkle-motion-stick"
